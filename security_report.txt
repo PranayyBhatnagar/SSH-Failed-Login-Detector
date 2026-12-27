@@ -1,0 +1,19 @@
+====================================
+        SSH SECURITY REPORT
+====================================
+Total Failed Login Attempts: 13
+Unique IP Addresses: 3
+Suspicious IP Addresses: 1
+------------------------------------
+[INFO] IP: 192.168.1.10
+Failed Attempts: 2
+Status: Below Threshold
+------------------------------------
+[INFO] IP: 192.168.1.20
+Failed Attempts: 3
+Status: Below Threshold
+------------------------------------
+[ALERT] Suspicious IP: 192.168.1.30
+Failed Attempts: 8
+Status: Possible Brute Force Activity
+------------------------------------
